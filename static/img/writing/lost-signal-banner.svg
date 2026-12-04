@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 588" role="img" aria-labelledby="title desc">
+  <title id="title">Lost Signal: What Do You Build When You're Lost?</title>
+  <desc id="desc">Editorial illustration of a landscape phone showing a small icy planet, a crashed ship, an astronaut, scattered gold ship parts and a broken signal.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071525"/><stop offset="1" stop-color="#0a2435"/></linearGradient>
+    <radialGradient id="pluto" cx=".38" cy=".34" r=".75"><stop offset="0" stop-color="#e8dccb"/><stop offset=".6" stop-color="#bfae98"/><stop offset="1" stop-color="#7d6f60"/></radialGradient>
+    <radialGradient id="torch" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fde68a" stop-opacity=".35"/><stop offset="1" stop-color="#fde68a" stop-opacity="0"/></radialGradient>
+    <clipPath id="screen"><rect x="20" y="20" width="610" height="398" rx="18"/></clipPath>
+  </defs>
+  <rect width="1400" height="588" fill="url(#bg)"/>
+  <path d="M0 0h1400v62L890 188 0 60Z" fill="#0b2d48" opacity=".45"/>
+  <path d="M0 588V466l640-152 760 74v200Z" fill="#06111c" opacity=".65"/>
+  <g transform="translate(54 48) scale(.72)"><path d="M3 49 25 7h10l22 42H44L30 21 16 49H3Zm20-13h14l-7-14-7 14Z" fill="#f8fafc"/><path d="M62 49V7h10v42H62Zm35 0V7h10v42H97Z" fill="#f8fafc"/><path d="M68 7h12l27 32v10H96L68 16V7Z" fill="#22d3ee"/><path d="M118 49V7h10v17l22-17h15l-28 21 29 21h-16l-22-17v17h-10Z" fill="#f8fafc"/><circle cx="160" cy="8" r="3.5" fill="#22d3ee"/></g>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <rect x="54" y="136" width="164" height="34" rx="17" fill="#0d2738" stroke="#38bdf8" stroke-opacity=".7"/><text x="136" y="158" fill="#d7efff" font-size="16" text-anchor="middle" font-weight="700">PROJECT STORY</text>
+    <rect x="230" y="136" width="126" height="34" rx="17" fill="#0d2738" stroke="#fbbf24" stroke-opacity=".7"/><text x="293" y="158" fill="#fff3d6" font-size="16" text-anchor="middle" font-weight="700">GAME JAM</text>
+    <text x="54" y="250" fill="#22d3ee" font-size="61" font-weight="820" letter-spacing="-2">Lost Signal:</text>
+    <text x="54" y="315" fill="#f8fafc" font-size="53" font-weight="800" letter-spacing="-2">What Do You Build</text>
+    <text x="54" y="372" fill="#f8fafc" font-size="53" font-weight="800" letter-spacing="-2">When You’re Lost?</text>
+    <rect x="54" y="406" width="72" height="4" rx="2" fill="#fbbf24"/>
+    <text x="54" y="452" fill="#a9b8c7" font-size="21">A three-flight Android adventure on a tiny Pluto.</text>
+    <text x="54" y="484" fill="#7f93a6" font-size="18">Coder’s Cup ’26 · Godot · drawn entirely in code.</text>
+  </g>
+  <g transform="translate(670 64)" font-family="Inter,Segoe UI,Arial,sans-serif">
+    <!-- landscape phone -->
+    <rect x="0" y="0" width="650" height="438" rx="34" fill="#05090f" stroke="#32485d" stroke-width="2"/>
+    <g clip-path="url(#screen)">
+      <rect x="20" y="20" width="610" height="398" fill="#0b1422"/>
+      <g fill="#c7d6e6"><circle cx="70" cy="70" r="1.6"/><circle cx="150" cy="120" r="1.2"/><circle cx="560" cy="64" r="1.4"/><circle cx="600" cy="170" r="1.1"/><circle cx="460" cy="96" r="1.3"/><circle cx="96" cy="300" r="1.2"/><circle cx="250" cy="58" r="1"/><circle cx="380" cy="380" r="1.1"/><circle cx="604" cy="300" r="1.3"/></g>
+      <!-- broken signal from Pluto Station -->
+      <g fill="none" stroke="#22d3ee" stroke-width="3" stroke-linecap="round">
+        <path d="M84 128a34 34 0 0 1 34-34" opacity=".9"/><path d="M70 128a48 48 0 0 1 48-48" opacity=".6" stroke-dasharray="20 14"/><path d="M56 128a62 62 0 0 1 62-62" opacity=".3" stroke-dasharray="8 22"/>
+      </g>
+      <circle cx="118" cy="128" r="7" fill="#22d3ee"/>
+      <text x="56" y="160" fill="#7fe7dc" font-size="12" font-weight="700" letter-spacing="1">SIGNAL LOST</text>
+      <!-- tiny Pluto -->
+      <circle cx="350" cy="250" r="128" fill="url(#pluto)"/>
+      <g fill="#8f8070" opacity=".55"><circle cx="300" cy="200" r="16"/><circle cx="402" cy="300" r="22"/><circle cx="410" cy="196" r="9"/><circle cx="292" cy="312" r="11"/></g>
+      <path d="M262 236c34-14 62 10 96-4s56-12 78 2" fill="none" stroke="#f4ede4" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+      <circle cx="342" cy="266" r="78" fill="url(#torch)"/>
+      <!-- crashed ship (blue) -->
+      <g transform="translate(300 262) rotate(-18)"><rect x="-26" y="-9" width="52" height="18" rx="9" fill="#60a5fa"/><path d="M-26 0l-14-10v20Z" fill="#3b82f6"/><path d="M8 -9l10 -12M14 9l10 12" stroke="#93c5fd" stroke-width="3" stroke-linecap="round"/></g>
+      <!-- astronaut (green) and scanner line to gold part -->
+      <path d="M372 272L436 220" stroke="#4ade80" stroke-width="2.5" stroke-dasharray="6 6"/>
+      <circle cx="372" cy="272" r="10" fill="#4ade80" stroke="#052e16" stroke-width="3"/>
+      <circle cx="436" cy="220" r="9" fill="#fbbf24"/><circle cx="436" cy="220" r="17" fill="none" stroke="#fbbf24" stroke-width="2" opacity=".7"/><circle cx="436" cy="220" r="26" fill="none" stroke="#fbbf24" stroke-width="1.5" opacity=".35"/>
+      <circle cx="268" cy="330" r="6" fill="#fbbf24" opacity=".85"/><circle cx="420" cy="330" r="6" fill="#fbbf24" opacity=".85"/><circle cx="252" cy="196" r="6" fill="#fbbf24" opacity=".85"/>
+      <!-- meteor (don't touch) -->
+      <circle cx="530" cy="140" r="15" fill="#c2410c"/><circle cx="526" cy="136" r="5" fill="#ea580c"/><path d="M546 126l40-26M548 134l34-14" stroke="#f97316" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+      <!-- HUD -->
+      <rect x="440" y="34" width="174" height="44" rx="8" fill="#0d1b2b" stroke="#2d485d"/>
+      <text x="456" y="61" fill="#86efac" font-size="15" font-weight="800">PARTS 1 / 6</text><text x="598" y="61" fill="#fca5a5" font-size="15" font-weight="800" text-anchor="end">♥ 3</text>
+      <circle cx="80" cy="358" r="40" fill="none" stroke="#60a5fa" stroke-width="3" opacity=".8"/><circle cx="88" cy="352" r="17" fill="#60a5fa"/>
+      <circle cx="572" cy="358" r="38" fill="#10273a" stroke="#22d3ee" stroke-width="3"/><text x="572" y="364" fill="#e4edf5" font-size="15" font-weight="800" text-anchor="middle">SCAN</text>
+    </g>
+  </g>
+</svg>

@@ -65,6 +65,32 @@ The implementation uses an MVC structure, object-oriented inheritance, centraliz
 
 ---
 
+## Software Load Balancer with Health Checks
+
+**Team networking project** · Python asyncio · Docker · Nginx · HAProxy
+
+A three-person Computer Networks project: a Python reverse proxy that spreads requests across three backends with round-robin, least-connections, or IP-hash scheduling. It health-checks each backend, takes a failed one out of rotation, and brings it back when it recovers. The network runs across Linux namespaces and two routers.
+
+**My contribution:** the three Dockerized Nginx backends with configurable response delays, the HAProxy reference setup, and the benchmark and failure-testing tools that compared our proxy with HAProxy. I also added upstream timeouts and stricter HTTP response checks to the proxy.
+
+**Measured result:** in 90 routed Docker trials with a backend stopped and restarted under continuous traffic, every run passed the routing and recovery checks. On a single machine, our proxy marked a failed backend down in 2.49 s on average, against 2.37 s for HAProxy.
+
+[Read the story](/load-balancer-failover/) · [View the repository](https://github.com/RED-Mushaf-Ali-Mir/Software-Load-Balancer-With-Health-Checks)
+
+---
+
+## Lost Signal: Escape Pluto
+
+**Game-jam Android adventure** · Godot 4 · GDScript · Android
+
+Our team's entry for Coder's Cup '26 under the theme LOST. Three astronauts, one per level, search a tiny top-down Pluto for their ship's scattered parts, using a scanner and a mini-map while avoiding meteors, electrical hazards, and fractured ice. Everything on screen is drawn in code, and the sound effects are synthesized.
+
+**My contribution:** the Godot project and Android release in our repository, including the three-flight campaign and a headless test that plays through every flight with A* pathfinding.
+
+[Read the story](/lost-signal/) · [Download the Android APK](https://github.com/aazannoorkhuwaja/lost-signal-escape-pluto/releases/download/pluto-campaign/LostSignal.apk) · [View the repository](https://github.com/aazannoorkhuwaja/lost-signal-escape-pluto)
+
+---
+
 ## Earlier & Learning Projects
 
 ### Stock Market Simulator
