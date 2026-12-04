@@ -13,15 +13,17 @@ I learn best by building systems that have constraints, failure modes, and a rea
 
 ## Pharma-Khaato
 
-**Pharmacy POS & relational database system** · Python · MySQL · CustomTkinter
+**Offline pharmacy checkout for Windows and Ubuntu** · Python · PySide6 · SQLite
 
-Pharma-Khaato replaces manual pharmacy inventory and customer-credit records with a desktop system built around a relational database. It tracks medicine batches, expiry dates, stock levels, sales, receipts, and running customer balances.
+Pharma-Khaato replaces paper inventory and customer-credit records with a desktop checkout that runs without an internet connection. It handles sales and receipts, tracks medicine stock by batch and expiry date, and keeps running customer balances.
 
-**What makes it interesting:** checkout operations use database transactions to protect data integrity, while batch handling supports FEFO (First-Expiry-First-Out) inventory decisions.
+**Where it is now:** version 2.5.1 ships as a Windows installer and an Ubuntu `.deb` package. More than 300 automated tests run in CI on both Windows and Ubuntu, and the release pipeline builds both installers. The project also includes a practice-shop mode for training, backups with recovery, and upgrade guides. Validation in a working pharmacy is still pending.
 
-**My contribution:** database schema design, RDBMS integration, and application architecture as part of a team project.
+**What makes it interesting:** checkout runs inside database transactions to protect data integrity, and batch handling supports FEFO (First-Expiry-First-Out) stock decisions.
 
-[View Pharma-Khaato on GitHub](https://github.com/aazannoorkhuwaja/Pharma-Khaato)
+**My role:** lead developer and primary contributor, including database schema design and application architecture.
+
+[View Pharma-Khaato on GitHub](https://github.com/aazannoorkhuwaja/Pharma-Khaato) · [Release v2.5.1](https://github.com/aazannoorkhuwaja/Pharma-Khaato/releases/tag/v2.5.1) · [System flow diagram](/img/projects/pharma-khaato/pharma_khaato_system_flows.svg)
 
 ---
 
