@@ -443,6 +443,12 @@ html:not(.dark) .visual-frame { border-color: var(--p-border); background: #f8fa
   backdrop-filter: blur(8px);
 }
 .motion-demo { margin: 1rem 0; min-height: 230px; aspect-ratio: 16 / 10; }
+
+/* The Pharma-Khaato demo GIF has its own step captions along the bottom, so the
+   overlay label is hidden while the GIF is shown (same query as its <source>). */
+@media (min-width: 768px) and (prefers-reduced-motion: no-preference) {
+  .pharma-visual .motion-demo figcaption { display: none; }
+}
 .motion-fallback { display: none !important; }
 .flashyt-demo img { object-position: center; }
 .fyp-evidence { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 0.75rem; min-height: 250px; }
